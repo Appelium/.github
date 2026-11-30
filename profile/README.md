@@ -20,6 +20,11 @@ Mobile app quality for iOS and Android, hosted in Switzerland. Bug reports from 
 - [AppeliumFeedback](https://github.com/Appelium/AppeliumFeedback): bug reports, crash and error reporting, network monitoring and performance traces for iOS apps.
 - [AppeliumTests](https://github.com/Appelium/AppeliumTests): video recordings and logs of XCUITest runs.
 
-The Android SDKs and their setup are in the [developer documentation](https://developer.appelium.com/documentation/).
+### Android SDKs
+
+On [Maven Central](https://central.sonatype.com/namespace/com.appelium):
+
+- [`com.appelium:feedback`](https://developer.appelium.com/documentation/feedback/android/integration/): bug reports, crash and error reporting, network monitoring and performance traces for Android apps.
+- [`com.appelium:appelium-tests`](https://developer.appelium.com/documentation/tests/android/integration/): video recordings and logs of Android UI test runs.
 
 [Website](https://www.appelium.com/) · [Documentation](https://developer.appelium.com/documentation/) · [Pricing](https://www.appelium.com/pricing)
