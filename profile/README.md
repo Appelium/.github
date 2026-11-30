@@ -24,7 +24,7 @@ Mobile app quality for iOS and Android, hosted in Switzerland. Bug reports from 
 
 On [Maven Central](https://central.sonatype.com/namespace/com.appelium):
 
-- [`com.appelium:feedback`](https://developer.appelium.com/documentation/feedback/android/integration/): bug reports, crash and error reporting, network monitoring and performance traces for Android apps.
-- [`com.appelium:appelium-tests`](https://developer.appelium.com/documentation/tests/android/integration/): video recordings and logs of Android UI test runs.
+- [AppeliumFeedback for Android](https://github.com/Appelium/AppeliumFeedback-Android) (`com.appelium:feedback`): bug reports, crash and error reporting, network monitoring and performance traces for Android apps.
+- [AppeliumTests for Android](https://github.com/Appelium/AppeliumTests-Android) (`com.appelium:appelium-tests`): video recordings and logs of Android UI test runs.
 
 [Website](https://www.appelium.com/) · [Documentation](https://developer.appelium.com/documentation/) · [Pricing](https://www.appelium.com/pricing)
